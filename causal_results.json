@@ -1,0 +1,1504 @@
+{
+  "protocol": {
+    "replicates_per_cell": 80,
+    "sizes": [
+      500,
+      2000
+    ],
+    "regimes": [
+      "randomized",
+      "measured_confounding",
+      "weak_overlap",
+      "hidden_confounding"
+    ],
+    "base_seed": 389110,
+    "folds": 2,
+    "true_ate": 1.0,
+    "treatment_cost": 1.25
+  },
+  "population_oracle_value": 0.775,
+  "treat_none_regret": 0.775,
+  "treat_all_regret": 1.025,
+  "independent_simulated_datasets": 640,
+  "dataset_observations": 800000,
+  "successful_specification_runs": 2880,
+  "failed_specification_runs": [],
+  "results": [
+    {
+      "regime": "randomized",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": -0.012799585268002622,
+          "rmse": 0.36853677459658013,
+          "monte_carlo_se_of_bias": 0.04143861173310843
+        },
+        "outcome": {
+          "bias": 0.00805762452768563,
+          "rmse": 0.18230814416995592,
+          "monte_carlo_se_of_bias": 0.020491225080187116
+        },
+        "ipw": {
+          "bias": 0.007726661323788231,
+          "rmse": 0.2342205544026074,
+          "monte_carlo_se_of_bias": 0.026337528408172516
+        },
+        "aipw": {
+          "bias": 0.017948878901257244,
+          "rmse": 0.19489994651944303,
+          "monte_carlo_se_of_bias": 0.02183477278390901
+        }
+      },
+      "aipw_covered": 0.9875,
+      "aipw_interval_width": 0.8086561184042543,
+      "treated_ess": 248.21947647107248,
+      "control_ess": 244.62467236126864,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.0359375,
+      "coverage_monte_carlo_se": 0.012421629321469847,
+      "coverage_wilson_95": [
+        0.9325372992233133,
+        0.9977900244795476
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 500,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": -0.012799585268002622,
+          "rmse": 0.36853677459658013,
+          "monte_carlo_se_of_bias": 0.04143861173310843
+        },
+        "outcome": {
+          "bias": 0.00805762452768563,
+          "rmse": 0.18230814416995592,
+          "monte_carlo_se_of_bias": 0.020491225080187116
+        },
+        "ipw": {
+          "bias": -0.03907307658122341,
+          "rmse": 0.33228413409182284,
+          "monte_carlo_se_of_bias": 0.03712552100058585
+        },
+        "aipw": {
+          "bias": 0.0158221571248153,
+          "rmse": 0.18858298420184066,
+          "monte_carlo_se_of_bias": 0.021142434764640523
+        }
+      },
+      "aipw_covered": 0.9875,
+      "aipw_interval_width": 0.7994831786702528,
+      "treated_ess": 250.36557418979766,
+      "control_ess": 246.76990520350517,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.0359375,
+      "coverage_monte_carlo_se": 0.012421629321469847,
+      "coverage_wilson_95": [
+        0.9325372992233133,
+        0.9977900244795476
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 500,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": -0.012799585268002622,
+          "rmse": 0.36853677459658013,
+          "monte_carlo_se_of_bias": 0.04143861173310843
+        },
+        "outcome": {
+          "bias": -0.02849480657996662,
+          "rmse": 0.3068488802545698,
+          "monte_carlo_se_of_bias": 0.03437401898465818
+        },
+        "ipw": {
+          "bias": 0.007726661323788231,
+          "rmse": 0.2342205544026074,
+          "monte_carlo_se_of_bias": 0.026337528408172516
+        },
+        "aipw": {
+          "bias": 0.01584717280240157,
+          "rmse": 0.19409156180320872,
+          "monte_carlo_se_of_bias": 0.02176409814506671
+        }
+      },
+      "aipw_covered": 1,
+      "aipw_interval_width": 1.2423452035288607,
+      "treated_ess": 248.21947647107248,
+      "control_ess": 244.62467236126864,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.028203125,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.9541818704644728,
+        0.9999999999999999
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 500,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": -0.012799585268002622,
+          "rmse": 0.36853677459658013,
+          "monte_carlo_se_of_bias": 0.04143861173310843
+        },
+        "outcome": {
+          "bias": -0.02849480657996662,
+          "rmse": 0.3068488802545698,
+          "monte_carlo_se_of_bias": 0.03437401898465818
+        },
+        "ipw": {
+          "bias": -0.03907307658122341,
+          "rmse": 0.33228413409182284,
+          "monte_carlo_se_of_bias": 0.03712552100058585
+        },
+        "aipw": {
+          "bias": -0.030849821057954162,
+          "rmse": 0.30340970252690125,
+          "monte_carlo_se_of_bias": 0.03395934578550029
+        }
+      },
+      "aipw_covered": 0.95,
+      "aipw_interval_width": 1.2199826089639358,
+      "treated_ess": 250.36557418979766,
+      "control_ess": 246.76990520350517,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.028203125,
+      "coverage_monte_carlo_se": 0.02436698586202242,
+      "coverage_wilson_95": [
+        0.8783772379535698,
+        0.9803864454644556
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 0.0028711034569437245,
+          "rmse": 0.168897628393286,
+          "monte_carlo_se_of_bias": 0.0189997220638619
+        },
+        "outcome": {
+          "bias": 0.005036994820016599,
+          "rmse": 0.10854863406378451,
+          "monte_carlo_se_of_bias": 0.012199519932605214
+        },
+        "ipw": {
+          "bias": 0.0022474847118950426,
+          "rmse": 0.13125380278214618,
+          "monte_carlo_se_of_bias": 0.014765041486284426
+        },
+        "aipw": {
+          "bias": 0.005880188012524436,
+          "rmse": 0.1094367035955883,
+          "monte_carlo_se_of_bias": 0.012294804646733591
+        }
+      },
+      "aipw_covered": 0.95,
+      "aipw_interval_width": 0.3937752057639022,
+      "treated_ess": 997.7747780994115,
+      "control_ess": 995.5290604544218,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.0017578125,
+      "coverage_monte_carlo_se": 0.02436698586202242,
+      "coverage_wilson_95": [
+        0.8783772379535698,
+        0.9803864454644556
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 2000,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 0.0028711034569437245,
+          "rmse": 0.168897628393286,
+          "monte_carlo_se_of_bias": 0.0189997220638619
+        },
+        "outcome": {
+          "bias": 0.005036994820016599,
+          "rmse": 0.10854863406378451,
+          "monte_carlo_se_of_bias": 0.012199519932605214
+        },
+        "ipw": {
+          "bias": 0.008096169801595577,
+          "rmse": 0.16544738352898816,
+          "monte_carlo_se_of_bias": 0.018591984372995782
+        },
+        "aipw": {
+          "bias": 0.006587844365682635,
+          "rmse": 0.10861840654201396,
+          "monte_carlo_se_of_bias": 0.01219802772309584
+        }
+      },
+      "aipw_covered": 0.95,
+      "aipw_interval_width": 0.3928993859132611,
+      "treated_ess": 999.6288791503155,
+      "control_ess": 997.4393683063184,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.0017578125,
+      "coverage_monte_carlo_se": 0.02436698586202242,
+      "coverage_wilson_95": [
+        0.8783772379535698,
+        0.9803864454644556
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 2000,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 0.0028711034569437245,
+          "rmse": 0.168897628393286,
+          "monte_carlo_se_of_bias": 0.0189997220638619
+        },
+        "outcome": {
+          "bias": 0.009747057042963827,
+          "rmse": 0.14908624717396196,
+          "monte_carlo_se_of_bias": 0.01673762682065637
+        },
+        "ipw": {
+          "bias": 0.0022474847118950426,
+          "rmse": 0.13125380278214618,
+          "monte_carlo_se_of_bias": 0.014765041486284426
+        },
+        "aipw": {
+          "bias": 0.0068197074349661685,
+          "rmse": 0.11075584480575787,
+          "monte_carlo_se_of_bias": 0.012437361410277323
+        }
+      },
+      "aipw_covered": 1,
+      "aipw_interval_width": 0.605444473124495,
+      "treated_ess": 997.7747780994115,
+      "control_ess": 995.5290604544218,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.002421875,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.9541818704644728,
+        0.9999999999999999
+      ]
+    },
+    {
+      "regime": "randomized",
+      "n": 2000,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 0.0028711034569437245,
+          "rmse": 0.168897628393286,
+          "monte_carlo_se_of_bias": 0.0189997220638619
+        },
+        "outcome": {
+          "bias": 0.009747057042963827,
+          "rmse": 0.14908624717396196,
+          "monte_carlo_se_of_bias": 0.01673762682065637
+        },
+        "ipw": {
+          "bias": 0.008096169801595577,
+          "rmse": 0.16544738352898816,
+          "monte_carlo_se_of_bias": 0.018591984372995782
+        },
+        "aipw": {
+          "bias": 0.011973088888021352,
+          "rmse": 0.14766466975427306,
+          "monte_carlo_se_of_bias": 0.016558870748248224
+        }
+      },
+      "aipw_covered": 0.925,
+      "aipw_interval_width": 0.6032827176919552,
+      "treated_ess": 999.6288791503155,
+      "control_ess": 997.4393683063184,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.002421875,
+      "coverage_monte_carlo_se": 0.02944804747347436,
+      "coverage_wilson_95": [
+        0.8458798391878072,
+        0.9651747507069949
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.701295504981191,
+          "rmse": 1.7367291828098015,
+          "monte_carlo_se_of_bias": 0.03926892983072712
+        },
+        "outcome": {
+          "bias": 0.020462847583227403,
+          "rmse": 0.30255590762295254,
+          "monte_carlo_se_of_bias": 0.03396225550245973
+        },
+        "ipw": {
+          "bias": 0.04682027995834204,
+          "rmse": 0.365350818896686,
+          "monte_carlo_se_of_bias": 0.040766249730970684
+        },
+        "aipw": {
+          "bias": -0.02212609224727436,
+          "rmse": 0.3288686988031325,
+          "monte_carlo_se_of_bias": 0.036916782416387114
+        }
+      },
+      "aipw_covered": 0.95,
+      "aipw_interval_width": 1.1366013743473236,
+      "treated_ess": 122.78184721146106,
+      "control_ess": 146.23824700040234,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0065125,
+      "policy_regret": 0.0995703125,
+      "coverage_monte_carlo_se": 0.02436698586202242,
+      "coverage_wilson_95": [
+        0.8783772379535698,
+        0.9803864454644556
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 500,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.701295504981191,
+          "rmse": 1.7367291828098015,
+          "monte_carlo_se_of_bias": 0.03926892983072712
+        },
+        "outcome": {
+          "bias": 0.020462847583227403,
+          "rmse": 0.30255590762295254,
+          "monte_carlo_se_of_bias": 0.03396225550245973
+        },
+        "ipw": {
+          "bias": 2.686463980578493,
+          "rmse": 2.7046931115137576,
+          "monte_carlo_se_of_bias": 0.0352704036513009
+        },
+        "aipw": {
+          "bias": 0.011235867303165625,
+          "rmse": 0.2862839943614794,
+          "monte_carlo_se_of_bias": 0.03218464936272232
+        }
+      },
+      "aipw_covered": 0.8625,
+      "aipw_interval_width": 0.8295500646689844,
+      "treated_ess": 222.71625939935802,
+      "control_ess": 238.81154704330328,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0065125,
+      "policy_regret": 0.0995703125,
+      "coverage_monte_carlo_se": 0.03850223207815359,
+      "coverage_wilson_95": [
+        0.7703289993301339,
+        0.9214528567566089
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 500,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.701295504981191,
+          "rmse": 1.7367291828098015,
+          "monte_carlo_se_of_bias": 0.03926892983072712
+        },
+        "outcome": {
+          "bias": 2.657531634954187,
+          "rmse": 2.6726146186272612,
+          "monte_carlo_se_of_bias": 0.03190065848252283
+        },
+        "ipw": {
+          "bias": 0.04682027995834204,
+          "rmse": 0.365350818896686,
+          "monte_carlo_se_of_bias": 0.040766249730970684
+        },
+        "aipw": {
+          "bias": -0.0728765389325781,
+          "rmse": 0.3478099592248192,
+          "monte_carlo_se_of_bias": 0.03826304324798539
+        }
+      },
+      "aipw_covered": 1,
+      "aipw_interval_width": 2.0920996123128095,
+      "treated_ess": 122.78184721146106,
+      "control_ess": 146.23824700040234,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.6214062499999999,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.9541818704644728,
+        0.9999999999999999
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 500,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.701295504981191,
+          "rmse": 1.7367291828098015,
+          "monte_carlo_se_of_bias": 0.03926892983072712
+        },
+        "outcome": {
+          "bias": 2.657531634954187,
+          "rmse": 2.6726146186272612,
+          "monte_carlo_se_of_bias": 0.03190065848252283
+        },
+        "ipw": {
+          "bias": 2.686463980578493,
+          "rmse": 2.7046931115137576,
+          "monte_carlo_se_of_bias": 0.0352704036513009
+        },
+        "aipw": {
+          "bias": 2.6681957892675072,
+          "rmse": 2.682570166476617,
+          "monte_carlo_se_of_bias": 0.031202468298486656
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 1.125225426117795,
+      "treated_ess": 222.71625939935802,
+      "control_ess": 238.81154704330328,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.6214062499999999,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.6871232468556203,
+          "rmse": 1.6942092537434066,
+          "monte_carlo_se_of_bias": 0.017415308771577178
+        },
+        "outcome": {
+          "bias": -0.007597961500454281,
+          "rmse": 0.12960453183156873,
+          "monte_carlo_se_of_bias": 0.014556570421442048
+        },
+        "ipw": {
+          "bias": -0.01939237723894749,
+          "rmse": 0.15941203220372652,
+          "monte_carlo_se_of_bias": 0.017802052120487702
+        },
+        "aipw": {
+          "bias": 0.002546694776909525,
+          "rmse": 0.1351780621276048,
+          "monte_carlo_se_of_bias": 0.015206020970341945
+        }
+      },
+      "aipw_covered": 0.9625,
+      "aipw_interval_width": 0.5226104713080719,
+      "treated_ess": 495.7770380307358,
+      "control_ess": 582.2720102739603,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.01640625,
+      "coverage_monte_carlo_se": 0.02124080683495803,
+      "coverage_wilson_95": [
+        0.8954527990995489,
+        0.9871654310800886
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 2000,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.6871232468556203,
+          "rmse": 1.6942092537434066,
+          "monte_carlo_se_of_bias": 0.017415308771577178
+        },
+        "outcome": {
+          "bias": -0.007597961500454281,
+          "rmse": 0.12960453183156873,
+          "monte_carlo_se_of_bias": 0.014556570421442048
+        },
+        "ipw": {
+          "bias": 2.6677454318323433,
+          "rmse": 2.671707866180609,
+          "monte_carlo_se_of_bias": 0.016364995503682606
+        },
+        "aipw": {
+          "bias": -0.005300147680364705,
+          "rmse": 0.12805742052897434,
+          "monte_carlo_se_of_bias": 0.014395239801776292
+        }
+      },
+      "aipw_covered": 0.9125,
+      "aipw_interval_width": 0.4070784939200409,
+      "treated_ess": 888.7213457963572,
+      "control_ess": 963.5848395935566,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.01640625,
+      "coverage_monte_carlo_se": 0.031591879890250286,
+      "coverage_wilson_95": [
+        0.8302320449152499,
+        0.9569679982179401
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 2000,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.6871232468556203,
+          "rmse": 1.6942092537434066,
+          "monte_carlo_se_of_bias": 0.017415308771577178
+        },
+        "outcome": {
+          "bias": 2.6890005646222193,
+          "rmse": 2.6914378424644014,
+          "monte_carlo_se_of_bias": 0.012883913682669825
+        },
+        "ipw": {
+          "bias": -0.01939237723894749,
+          "rmse": 0.15941203220372652,
+          "monte_carlo_se_of_bias": 0.017802052120487702
+        },
+        "aipw": {
+          "bias": -0.029943300933726904,
+          "rmse": 0.164429429033836,
+          "monte_carlo_se_of_bias": 0.01819042586595013
+        }
+      },
+      "aipw_covered": 1,
+      "aipw_interval_width": 1.0110341162712604,
+      "treated_ess": 495.7770380307358,
+      "control_ess": 582.2720102739603,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.560546875,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.9541818704644728,
+        0.9999999999999999
+      ]
+    },
+    {
+      "regime": "measured_confounding",
+      "n": 2000,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 1.6871232468556203,
+          "rmse": 1.6942092537434066,
+          "monte_carlo_se_of_bias": 0.017415308771577178
+        },
+        "outcome": {
+          "bias": 2.6890005646222193,
+          "rmse": 2.6914378424644014,
+          "monte_carlo_se_of_bias": 0.012883913682669825
+        },
+        "ipw": {
+          "bias": 2.6677454318323433,
+          "rmse": 2.671707866180609,
+          "monte_carlo_se_of_bias": 0.016364995503682606
+        },
+        "aipw": {
+          "bias": 2.6879792714864412,
+          "rmse": 2.6904839763320285,
+          "monte_carlo_se_of_bias": 0.013058516285456762
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.5577880922879087,
+      "treated_ess": 888.7213457963572,
+      "control_ess": 963.5848395935566,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.560546875,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 1.0677258037922963,
+          "rmse": 1.1322663685649723,
+          "monte_carlo_se_of_bias": 0.04239487927332803
+        },
+        "ipw": {
+          "bias": 0.3789269837216903,
+          "rmse": 0.7515680842742035,
+          "monte_carlo_se_of_bias": 0.07302409228823897
+        },
+        "aipw": {
+          "bias": 0.6492321824456406,
+          "rmse": 1.0516055708471996,
+          "monte_carlo_se_of_bias": 0.09307488817632079
+        }
+      },
+      "aipw_covered": 0.4125,
+      "aipw_interval_width": 1.75749439339992,
+      "treated_ess": 106.28884870317965,
+      "control_ess": 98.27605018833869,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.214975,
+      "policy_regret": 0.5204687499999999,
+      "coverage_monte_carlo_se": 0.05503904863821685,
+      "coverage_wilson_95": [
+        0.3110585761276188,
+        0.5219595965410984
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 1.0677258037922963,
+          "rmse": 1.1322663685649723,
+          "monte_carlo_se_of_bias": 0.04239487927332803
+        },
+        "ipw": {
+          "bias": 3.958835629085325,
+          "rmse": 3.9689716379505833,
+          "monte_carlo_se_of_bias": 0.03189308181415266
+        },
+        "aipw": {
+          "bias": 1.036239224752123,
+          "rmse": 1.1096287653618495,
+          "monte_carlo_se_of_bias": 0.04464831151974643
+        }
+      },
+      "aipw_covered": 0.0625,
+      "aipw_interval_width": 0.8380103825815863,
+      "treated_ess": 223.92988610848195,
+      "control_ess": 248.82094642304347,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.214975,
+      "policy_regret": 0.5204687499999999,
+      "coverage_monte_carlo_se": 0.027063293868263706,
+      "coverage_wilson_95": [
+        0.026989375670841982,
+        0.13810148767274424
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 3.95482491988915,
+          "rmse": 3.9621026205692202,
+          "monte_carlo_se_of_bias": 0.027006100798148178
+        },
+        "ipw": {
+          "bias": 0.3789269837216903,
+          "rmse": 0.7515680842742035,
+          "monte_carlo_se_of_bias": 0.07302409228823897
+        },
+        "aipw": {
+          "bias": 1.5422858012659477,
+          "rmse": 1.744835720283529,
+          "monte_carlo_se_of_bias": 0.09180373934021153
+        }
+      },
+      "aipw_covered": 0.475,
+      "aipw_interval_width": 3.1014564233517543,
+      "treated_ess": 106.28884870317965,
+      "control_ess": 98.27605018833869,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.8936718749999999,
+      "coverage_monte_carlo_se": 0.05583177858531824,
+      "coverage_wilson_95": [
+        0.36924733297407564,
+        0.5830435735027005
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 3.95482491988915,
+          "rmse": 3.9621026205692202,
+          "monte_carlo_se_of_bias": 0.027006100798148178
+        },
+        "ipw": {
+          "bias": 3.958835629085325,
+          "rmse": 3.9689716379505833,
+          "monte_carlo_se_of_bias": 0.03189308181415266
+        },
+        "aipw": {
+          "bias": 3.9414713586520986,
+          "rmse": 3.9490322208800377,
+          "monte_carlo_se_of_bias": 0.02748049031169048
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.9714542362845753,
+      "treated_ess": 223.92988610848195,
+      "control_ess": 248.82094642304347,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.8936718749999999,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.05,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 1.0677258037922963,
+          "rmse": 1.1322663685649723,
+          "monte_carlo_se_of_bias": 0.04239487927332803
+        },
+        "ipw": {
+          "bias": 0.5451699484333353,
+          "rmse": 0.7294918333483005,
+          "monte_carlo_se_of_bias": 0.0545346321560268
+        },
+        "aipw": {
+          "bias": 0.8984556354739264,
+          "rmse": 1.0461371262864754,
+          "monte_carlo_se_of_bias": 0.060292573390732025
+        }
+      },
+      "aipw_covered": 0.2,
+      "aipw_interval_width": 1.0185443775533036,
+      "treated_ess": 130.59703515083348,
+      "control_ess": 149.6497788430346,
+      "clip_fraction": 0.492825,
+      "outcome_fallback_fraction": 0.214975,
+      "policy_regret": 0.5204687499999999,
+      "coverage_monte_carlo_se": 0.0447213595499958,
+      "coverage_wilson_95": [
+        0.12702844043960787,
+        0.30046243728170835
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.1,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.147947671836121,
+          "rmse": 3.16254562193912,
+          "monte_carlo_se_of_bias": 0.03414790358630788
+        },
+        "outcome": {
+          "bias": 1.0677258037922963,
+          "rmse": 1.1322663685649723,
+          "monte_carlo_se_of_bias": 0.04239487927332803
+        },
+        "ipw": {
+          "bias": 0.632426748531305,
+          "rmse": 0.7629822825883633,
+          "monte_carlo_se_of_bias": 0.048021404943343136
+        },
+        "aipw": {
+          "bias": 0.9656112563353436,
+          "rmse": 1.0712669896169418,
+          "monte_carlo_se_of_bias": 0.05219339216644973
+        }
+      },
+      "aipw_covered": 0.125,
+      "aipw_interval_width": 0.8804185859334099,
+      "treated_ess": 143.54267494232138,
+      "control_ess": 180.9878265235688,
+      "clip_fraction": 0.505325,
+      "outcome_fallback_fraction": 0.214975,
+      "policy_regret": 0.5204687499999999,
+      "coverage_monte_carlo_se": 0.0369754986443726,
+      "coverage_wilson_95": [
+        0.06933557616004862,
+        0.21502802099159665
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 0.6752477690529538,
+          "rmse": 0.7726508641096419,
+          "monte_carlo_se_of_bias": 0.04225147861967884
+        },
+        "ipw": {
+          "bias": 0.29074823463944244,
+          "rmse": 0.4571823780772073,
+          "monte_carlo_se_of_bias": 0.03969522990160778
+        },
+        "aipw": {
+          "bias": 0.3676267571733875,
+          "rmse": 0.5859617343961909,
+          "monte_carlo_se_of_bias": 0.051336778533642866
+        }
+      },
+      "aipw_covered": 0.6875,
+      "aipw_interval_width": 1.2444126564624376,
+      "treated_ess": 187.0233205772325,
+      "control_ess": 139.3153958300363,
+      "clip_fraction": 0.3209125,
+      "outcome_fallback_fraction": 0.13393125,
+      "policy_regret": 0.3463671875,
+      "coverage_monte_carlo_se": 0.05182226234930312,
+      "coverage_wilson_95": [
+        0.5793222425531256,
+        0.7784959588710517
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 0.6752477690529538,
+          "rmse": 0.7726508641096419,
+          "monte_carlo_se_of_bias": 0.04225147861967884
+        },
+        "ipw": {
+          "bias": 3.9840834505372227,
+          "rmse": 3.987045367084359,
+          "monte_carlo_se_of_bias": 0.017287523248112027
+        },
+        "aipw": {
+          "bias": 0.6680411093189036,
+          "rmse": 0.766055790487944,
+          "monte_carlo_se_of_bias": 0.042181427072520886
+        }
+      },
+      "aipw_covered": 0.0875,
+      "aipw_interval_width": 0.4157736193880961,
+      "treated_ess": 904.7005338176219,
+      "control_ess": 991.9040059379034,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.13393125,
+      "policy_regret": 0.3463671875,
+      "coverage_monte_carlo_se": 0.03159187989025028,
+      "coverage_wilson_95": [
+        0.04303200178205986,
+        0.16976795508474996
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 3.9807151771156315,
+          "rmse": 3.982733832421933,
+          "monte_carlo_se_of_bias": 0.014264880571389502
+        },
+        "ipw": {
+          "bias": 0.29074823463944244,
+          "rmse": 0.4571823780772073,
+          "monte_carlo_se_of_bias": 0.03969522990160778
+        },
+        "aipw": {
+          "bias": 1.2992321486996943,
+          "rmse": 1.3678559482906032,
+          "monte_carlo_se_of_bias": 0.04813295392881503
+        }
+      },
+      "aipw_covered": 0.4125,
+      "aipw_interval_width": 2.2327743240664963,
+      "treated_ess": 187.0233205772325,
+      "control_ess": 139.3153958300363,
+      "clip_fraction": 0.3209125,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.9449218749999999,
+      "coverage_monte_carlo_se": 0.05503904863821685,
+      "coverage_wilson_95": [
+        0.3110585761276188,
+        0.5219595965410984
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 3.9807151771156315,
+          "rmse": 3.982733832421933,
+          "monte_carlo_se_of_bias": 0.014264880571389502
+        },
+        "ipw": {
+          "bias": 3.9840834505372227,
+          "rmse": 3.987045367084359,
+          "monte_carlo_se_of_bias": 0.017287523248112027
+        },
+        "aipw": {
+          "bias": 3.9819644523230546,
+          "rmse": 3.983949587900442,
+          "monte_carlo_se_of_bias": 0.014148139998365653
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.4831406551911035,
+      "treated_ess": 904.7005338176219,
+      "control_ess": 991.9040059379034,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.9449218749999999,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.05,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 0.6752477690529538,
+          "rmse": 0.7726508641096419,
+          "monte_carlo_se_of_bias": 0.04225147861967884
+        },
+        "ipw": {
+          "bias": 0.5594324294716273,
+          "rmse": 0.5886845776246099,
+          "monte_carlo_se_of_bias": 0.020618563833071785
+        },
+        "aipw": {
+          "bias": 0.6116126114620524,
+          "rmse": 0.7193641935735066,
+          "monte_carlo_se_of_bias": 0.042607252086141696
+        }
+      },
+      "aipw_covered": 0.1375,
+      "aipw_interval_width": 0.46436386185365847,
+      "treated_ess": 515.5690908632092,
+      "control_ess": 601.4702419603532,
+      "clip_fraction": 0.5003375,
+      "outcome_fallback_fraction": 0.13393125,
+      "policy_regret": 0.3463671875,
+      "coverage_monte_carlo_se": 0.0385022320781536,
+      "coverage_wilson_95": [
+        0.07854714324339108,
+        0.22967100066986607
+      ]
+    },
+    {
+      "regime": "weak_overlap",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.1,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.1547553454853303,
+          "rmse": 3.1591633529493897,
+          "monte_carlo_se_of_bias": 0.01876969033624523
+        },
+        "outcome": {
+          "bias": 0.6752477690529538,
+          "rmse": 0.7726508641096419,
+          "monte_carlo_se_of_bias": 0.04225147861967884
+        },
+        "ipw": {
+          "bias": 0.6223854684909965,
+          "rmse": 0.6445584196723777,
+          "monte_carlo_se_of_bias": 0.01885718644926183
+        },
+        "aipw": {
+          "bias": 0.6432836279938668,
+          "rmse": 0.7446249412054989,
+          "monte_carlo_se_of_bias": 0.04219491795848529
+        }
+      },
+      "aipw_covered": 0.075,
+      "aipw_interval_width": 0.41044835920042455,
+      "treated_ess": 583.2724529714126,
+      "control_ess": 737.3902579988489,
+      "clip_fraction": 0.5003375,
+      "outcome_fallback_fraction": 0.13393125,
+      "policy_regret": 0.3463671875,
+      "coverage_monte_carlo_se": 0.02944804747347437,
+      "coverage_wilson_95": [
+        0.03482524929300514,
+        0.15412016081219287
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 500,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.6970514618386408,
+          "rmse": 3.7159080605218757,
+          "monte_carlo_se_of_bias": 0.04206432728545008
+        },
+        "outcome": {
+          "bias": 3.088109870214245,
+          "rmse": 3.103105442832077,
+          "monte_carlo_se_of_bias": 0.034281193652212646
+        },
+        "ipw": {
+          "bias": 3.1123078354035445,
+          "rmse": 3.128549497028664,
+          "monte_carlo_se_of_bias": 0.03581985395372135
+        },
+        "aipw": {
+          "bias": 3.052770710954069,
+          "rmse": 3.068873917179661,
+          "monte_carlo_se_of_bias": 0.035324554139396454
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 1.1606435880884216,
+      "treated_ess": 180.59183203772642,
+      "control_ess": 199.79826574857853,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0006875,
+      "policy_regret": 0.707578125,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 500,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.6970514618386408,
+          "rmse": 3.7159080605218757,
+          "monte_carlo_se_of_bias": 0.04206432728545008
+        },
+        "outcome": {
+          "bias": 3.088109870214245,
+          "rmse": 3.103105442832077,
+          "monte_carlo_se_of_bias": 0.034281193652212646
+        },
+        "ipw": {
+          "bias": 4.62342776967377,
+          "rmse": 4.635003328504084,
+          "monte_carlo_se_of_bias": 0.03683207082396949
+        },
+        "aipw": {
+          "bias": 3.0747129310318373,
+          "rmse": 3.0890008771800797,
+          "monte_carlo_se_of_bias": 0.033388167949881295
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 1.1101100527197272,
+      "treated_ess": 227.13400737524736,
+      "control_ess": 243.44598253317034,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0006875,
+      "policy_regret": 0.707578125,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 500,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.6970514618386408,
+          "rmse": 3.7159080605218757,
+          "monte_carlo_se_of_bias": 0.04206432728545008
+        },
+        "outcome": {
+          "bias": 4.589011367597488,
+          "rmse": 4.601063670915942,
+          "monte_carlo_se_of_bias": 0.03744389421141164
+        },
+        "ipw": {
+          "bias": 3.1123078354035445,
+          "rmse": 3.128549497028664,
+          "monte_carlo_se_of_bias": 0.03581985395372135
+        },
+        "aipw": {
+          "bias": 3.0287902917920846,
+          "rmse": 3.046622149098039,
+          "monte_carlo_se_of_bias": 0.037031612858419244
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 1.5675605781438045,
+      "treated_ess": 180.59183203772642,
+      "control_ess": 199.79826574857853,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 1.01859375,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 500,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.6970514618386408,
+          "rmse": 3.7159080605218757,
+          "monte_carlo_se_of_bias": 0.04206432728545008
+        },
+        "outcome": {
+          "bias": 4.589011367597488,
+          "rmse": 4.601063670915942,
+          "monte_carlo_se_of_bias": 0.03744389421141164
+        },
+        "ipw": {
+          "bias": 4.62342776967377,
+          "rmse": 4.635003328504084,
+          "monte_carlo_se_of_bias": 0.03683207082396949
+        },
+        "aipw": {
+          "bias": 4.582825133246054,
+          "rmse": 4.595290518890101,
+          "monte_carlo_se_of_bias": 0.038055381210915264
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 1.3142938023239465,
+      "treated_ess": 227.13400737524736,
+      "control_ess": 243.44598253317034,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 1.01859375,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 2000,
+      "specification": "full",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.571289650479971,
+          "rmse": 3.5764753886387095,
+          "monte_carlo_se_of_bias": 0.02166091910840694
+        },
+        "outcome": {
+          "bias": 2.9906412604552646,
+          "rmse": 2.995024147485521,
+          "monte_carlo_se_of_bias": 0.018223123189612406
+        },
+        "ipw": {
+          "bias": 3.0056405159148456,
+          "rmse": 3.011336169624185,
+          "monte_carlo_se_of_bias": 0.02082799223355495
+        },
+        "aipw": {
+          "bias": 2.9972260047457366,
+          "rmse": 3.0013188186606214,
+          "monte_carlo_se_of_bias": 0.01762870491531078
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.5553728465809538,
+      "treated_ess": 732.9309481914037,
+      "control_ess": 799.0359030756703,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.73234375,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 2000,
+      "specification": "propensity_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.571289650479971,
+          "rmse": 3.5764753886387095,
+          "monte_carlo_se_of_bias": 0.02166091910840694
+        },
+        "outcome": {
+          "bias": 2.9906412604552646,
+          "rmse": 2.995024147485521,
+          "monte_carlo_se_of_bias": 0.018223123189612406
+        },
+        "ipw": {
+          "bias": 4.489860147760085,
+          "rmse": 4.493724224599391,
+          "monte_carlo_se_of_bias": 0.020962069514214553
+        },
+        "aipw": {
+          "bias": 2.9948850672653444,
+          "rmse": 2.999030201549178,
+          "monte_carlo_se_of_bias": 0.01773417771364685
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.5448948276000247,
+      "treated_ess": 916.6932927217151,
+      "control_ess": 975.1632848910295,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 0.73234375,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 2000,
+      "specification": "outcome_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.571289650479971,
+          "rmse": 3.5764753886387095,
+          "monte_carlo_se_of_bias": 0.02166091910840694
+        },
+        "outcome": {
+          "bias": 4.482604144449472,
+          "rmse": 4.485835433916669,
+          "monte_carlo_se_of_bias": 0.019152824541921982
+        },
+        "ipw": {
+          "bias": 3.0056405159148456,
+          "rmse": 3.011336169624185,
+          "monte_carlo_se_of_bias": 0.02082799223355495
+        },
+        "aipw": {
+          "bias": 2.9758808192212274,
+          "rmse": 2.9802283722970793,
+          "monte_carlo_se_of_bias": 0.018104653865541703
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.7505570510951883,
+      "treated_ess": 732.9309481914037,
+      "control_ess": 799.0359030756703,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 1.025,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    },
+    {
+      "regime": "hidden_confounding",
+      "n": 2000,
+      "specification": "both_coarsened",
+      "clip": 0.01,
+      "replicates": 80,
+      "estimates": {
+        "naive": {
+          "bias": 3.571289650479971,
+          "rmse": 3.5764753886387095,
+          "monte_carlo_se_of_bias": 0.02166091910840694
+        },
+        "outcome": {
+          "bias": 4.482604144449472,
+          "rmse": 4.485835433916669,
+          "monte_carlo_se_of_bias": 0.019152824541921982
+        },
+        "ipw": {
+          "bias": 4.489860147760085,
+          "rmse": 4.493724224599391,
+          "monte_carlo_se_of_bias": 0.020962069514214553
+        },
+        "aipw": {
+          "bias": 4.484484457271046,
+          "rmse": 4.487542291634165,
+          "monte_carlo_se_of_bias": 0.018635399721499944
+        }
+      },
+      "aipw_covered": 0,
+      "aipw_interval_width": 0.6456513790034663,
+      "treated_ess": 916.6932927217151,
+      "control_ess": 975.1632848910295,
+      "clip_fraction": 0.0,
+      "outcome_fallback_fraction": 0.0,
+      "policy_regret": 1.025,
+      "coverage_monte_carlo_se": 0.0,
+      "coverage_wilson_95": [
+        0.0,
+        0.0458181295355271
+      ]
+    }
+  ]
+}
