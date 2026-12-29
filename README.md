@@ -45,10 +45,22 @@ For stationary demand at a 5:1 cost ratio, the median diagnoses absolute predict
 
 ## Evaluation boundary
 
-This is a classical, illustrative synthetic workload, not a novel predictive method, commercial benchmark, customer case study or operational recommendation. It uses a single fixed seed and no external data; it does not model lead times, stockout censoring, multiperiod inventory, joint constraints or uncertain unit costs. More extensive sensitivity analysis is future work.
+This is a classical, illustrative synthetic workload, not a novel predictive method, commercial benchmark, customer case study or operational recommendation. It uses a single fixed seed and no external data; it does not model lead times, stockout censoring, multiperiod inventory, joint constraints or uncertain unit costs. A separate, larger causal-estimation and policy-regret experiment is documented below.
 
 The regression suite covers exact empirical optimality, deterministic reproduction, input validation, cost accounting and train-only policy selection. All six tests passed in a local Python 3.14.2 run.
 
 ## Provenance
 
 Original standalone implementation; no proprietary software or data. Mathematical method: classical newsvendor critical-fractile rule. No third-party runtime packages.
+
+## Experiment 02 · Causal estimation and heterogeneous decision regret
+
+[Full protocol, numerical results and limitations](CAUSAL_STUDY.md) · [Result fixture](causal_results.json)
+
+A fixed known-truth simulation across four confounding/overlap regimes, 640 independently seeded datasets and 2,880 specification runs compares raw differences, outcome regression, normalized IPW and cross-fitted AIPW. Measured confounding with one coarsened nuisance can retain low AIPW error, while weak overlap and hidden confounding undermine estimation and interval coverage. Good ATE estimation does not guarantee a good treatment policy. These are controlled synthetic experiments rather than claims about human treatments or commercial systems.
+
+```bash
+python causal_study.py
+python verify_causal.py
+```
+
